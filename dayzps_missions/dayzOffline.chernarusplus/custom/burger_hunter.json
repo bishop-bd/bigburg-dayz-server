@@ -109,7 +109,7 @@
                     "simpleChildrenTypes": [],
                     "complexChildrenTypes": [
                         {
-                            "itemType": "FishingHook",
+                            "itemType": "Hook",
                             "attributes": {
                                 "healthMin": 1,
                                 "healthMax": 1,
@@ -251,37 +251,6 @@
                         "quantityMax": 1
                     },
                     "quickBarSlot": -1
-                }
-            ]
-        },
-        {
-            "slotName": "Eyewear",
-            "discreteItemSets": [
-                {
-                    "itemType": "SportGlasses_Green",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "SportGlasses_Blue",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "",
-                    "spawnWeight": 1
                 }
             ]
         },

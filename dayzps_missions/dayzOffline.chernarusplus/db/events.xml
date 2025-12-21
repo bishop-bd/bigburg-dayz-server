@@ -220,10 +220,10 @@
         </children>
     </event>
     <event name="InfectedArmy">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -243,10 +243,10 @@
         </children>
     </event>
     <event name="InfectedArmyHard">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -268,10 +268,10 @@
         </children>
     </event>
     <event name="InfectedCity">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -327,10 +327,10 @@
         </children>
     </event>
     <event name="InfectedCityTier1">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -355,10 +355,10 @@
         </children>
     </event>
     <event name="InfectedFirefighter">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -373,10 +373,10 @@
         </children>
     </event>
     <event name="InfectedIndustrial">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -415,10 +415,10 @@
         </children>
     </event>
     <event name="InfectedMedic">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -444,10 +444,10 @@
         </children>
     </event>
     <event name="InfectedNBC">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -461,10 +461,10 @@
         </children>
     </event>
     <event name="InfectedNBCYellow">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -478,10 +478,10 @@
         </children>
     </event>
     <event name="InfectedPolice">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -498,10 +498,10 @@
         </children>
     </event>
     <event name="InfectedPoliceHard">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -516,10 +516,10 @@
         </children>
     </event>
     <event name="InfectedPrisoner">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -533,10 +533,10 @@
         </children>
     </event>
     <event name="InfectedReligious">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -550,10 +550,10 @@
         </children>
     </event>
     <event name="InfectedSanta">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>250</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>188</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -567,10 +567,10 @@
         </children>
     </event>
     <event name="InfectedSolitude">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -602,10 +602,10 @@
         </children>
     </event>
     <event name="InfectedVillage">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -642,10 +642,10 @@
         </children>
     </event>
     <event name="InfectedVillageTier1">
-        <nominal>50</nominal>
-        <min>25</min>
-        <max>100</max>
-        <lifetime>3</lifetime>
+        <nominal>38</nominal>
+        <min>19</min>
+        <max>75</max>
+        <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
         <distanceradius>50</distanceradius>
@@ -1061,7 +1061,6 @@
             <child lootmax="0" lootmin="0" max="10" min="6" type="Boat_01_Orange"/>
         </children>
     </event>
-
     <event name="VehicleCivilianSedan">
         <nominal>60</nominal>
         <min>60</min>
@@ -1081,7 +1080,6 @@
             <child lootmax="0" lootmin="0" max="5" min="3" type="CivilianSedan_Wine"/>
         </children>
     </event>
-
     <event name="VehicleHatchback02">
         <nominal>60</nominal>
         <min>60</min>
@@ -1101,7 +1099,6 @@
             <child lootmax="0" lootmin="0" max="5" min="3" type="Hatchback_02_Blue"/>
         </children>
     </event>
-
     <event name="VehicleOffroad02">
         <nominal>10</nominal>
         <min>10</min>
@@ -1119,7 +1116,6 @@
             <child lootmax="0" lootmin="0" max="3" min="2" type="Offroad_02"/>
         </children>
     </event>
-
     <event name="VehicleOffroadHatchback">
         <nominal>70</nominal>
         <min>70</min>
@@ -1139,7 +1135,6 @@
             <child lootmax="0" lootmin="0" max="5" min="3" type="OffroadHatchback_White"/>
         </children>
     </event>
-
     <event name="VehicleSedan02">
         <nominal>60</nominal>
         <min>60</min>
@@ -1159,7 +1154,6 @@
             <child lootmax="0" lootmin="0" max="5" min="3" type="Sedan_02_Red"/>
         </children>
     </event>
-
     <event name="VehicleTruck01">
         <nominal>30</nominal>
         <min>30</min>
