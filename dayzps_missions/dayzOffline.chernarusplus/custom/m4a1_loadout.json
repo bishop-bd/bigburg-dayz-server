@@ -267,7 +267,7 @@
          "slotName":"Back",
          "discreteItemSets":[
             {
-               "itemType":"CoyoteBag_Camo",
+               "itemType":"CoyoteBag_Brown",
                "spawnWeight":1,
                "attributes":{
                   "healthMin":0.8,
@@ -283,7 +283,7 @@
                ]
             },
             {
-               "itemType":"CoyoteBag_Camo",
+               "itemType":"CoyoteBag_Green",
                "spawnWeight":1,
                "attributes":{
                   "healthMin":0.8,
@@ -299,7 +299,7 @@
                ]
             },
             {
-               "itemType":"CoyoteBag_Camo",
+               "itemType":"CoyoteBag_Brown",
                "spawnWeight":1,
                "attributes":{
                   "healthMin":0.8,
@@ -331,7 +331,7 @@
                "quickBarSlot":-1
             },
             {
-               "itemType":"BallisticHelmet_Camo",
+               "itemType":"BallisticHelmet_Green",
                "spawnWeight":1,
                "attributes":{
                   "healthMin":1.0,
