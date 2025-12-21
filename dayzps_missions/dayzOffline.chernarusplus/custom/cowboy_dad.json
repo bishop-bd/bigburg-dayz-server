@@ -242,7 +242,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         },
                         {
                             "itemType": "NylonKnifeSheath",
@@ -251,7 +252,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         },
                         {
                             "itemType": "Canteen",
@@ -260,7 +262,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         }
                     ]
                 }
@@ -526,7 +529,7 @@
                         "quantityMin": 1,
                         "quantityMax": 1
                     },
-                    "quickBarSlot": 7
+                    "quickBarSlot": 6
                 },
                 {
                     "itemType": "OrienteeringCompass",
@@ -536,7 +539,7 @@
                         "quantityMin": 1,
                         "quantityMax": 1
                     },
-                    "quickBarSlot": 6
+                    "quickBarSlot": 5
                 },
                 {
                     "itemType": "CombatKnife",
@@ -546,7 +549,7 @@
                         "quantityMin": 1,
                         "quantityMax": 1
                     },
-                    "quickBarSlot": 5
+                    "quickBarSlot": 4
                 }
             ],
             "simpleChildrenUseDefaultAttributes": false,

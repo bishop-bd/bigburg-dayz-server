@@ -1,6 +1,6 @@
 {
     "spawnWeight": 1,
-    "name": "Burger",
+    "name": "Wild Burger",
     "characterTypes": [
         "SurvivorM_Boris",
         "SurvivorM_Cyril",
@@ -96,7 +96,7 @@
             "slotName": "Vest",
             "discreteItemSets": [
                 {
-                    "itemType": "HuntingVest_Autumn",
+                    "itemType": "HuntingVest",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -106,8 +106,18 @@
                     },
                     "quickBarSlot": -1,
                     "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "FishingHook"
+                    "simpleChildrenTypes": [],
+                    "complexChildrenTypes": [
+                        {
+                            "itemType": "FishingHook",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        }
                     ]
                 }
             ]
@@ -174,7 +184,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         },
                         {
                             "itemType": "NylonKnifeSheath",
@@ -183,7 +194,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         },
                         {
                             "itemType": "Canteen",
@@ -192,7 +204,8 @@
                                 "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
-                            }
+                            },
+                            "quickBarSlot": -1
                         }
                     ]
                 }
@@ -487,8 +500,11 @@
                             "itemType": "PistolOptic",
                             "attributes": {
                                 "healthMin": 1,
-                                "healthMax": 1
-                            }
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
                         }
                     ]
                 },
@@ -501,6 +517,16 @@
                         "quantityMax": 1
                     },
                     "quickBarSlot": 5
+                },
+                {
+                    "itemType": "FishingRod",
+                    "attributes": {
+                        "healthMin": 1,
+                        "healthMax": 1,
+                        "quantityMin": 1,
+                        "quantityMax": 1
+                    },
+                    "quickBarSlot": 8
                 }
             ],
             "simpleChildrenUseDefaultAttributes": false,
