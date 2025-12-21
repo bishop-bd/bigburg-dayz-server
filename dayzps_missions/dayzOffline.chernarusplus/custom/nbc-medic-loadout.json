@@ -91,7 +91,7 @@
          "slotName":"shoulderR",
          "discreteItemSets":[
             {
-               "itemType":"FirefighterAxe_Black",
+               "itemType":"Shovel",
                "spawnWeight":3,
                "attributes":{
                   "healthMin":0.8,
@@ -102,7 +102,7 @@
                "quickBarSlot":2
             },
             {
-               "itemType":"FirefighterAxe_Green",
+               "itemType":"Shovel",
                "spawnWeight":3,
                "attributes":{
                   "healthMin":0.8,
@@ -665,11 +665,13 @@
             "ChelatingTablets",
             "FilteringBottle",
             "AmmoBox_45ACP_25rnd",
-			"Heatpack",
-			"Heatpack",
-			 "Grenade_ChemGas",
-			"Grenade_ChemGas",
-			"AntiChemInjector"
+   			"Heatpack",
+   			"Heatpack",
+   			"AmmoBox_762x39_20Rnd",
+   			"AmmoBox_762x39_20Rnd",
+   			"AntiChemInjector",
+            "Whetstone",
+            "WeaponCleaningKit"
          ]
       }
    ]

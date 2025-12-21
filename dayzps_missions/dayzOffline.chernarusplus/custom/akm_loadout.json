@@ -148,7 +148,7 @@
          "slotName":"shoulderR",
          "discreteItemSets":[
             {
-               "itemType":"FirefighterAxe_Black",
+               "itemType":"FirefighterAxe",
                "spawnWeight":3,
                "attributes":{
                   "healthMin":0.8,
@@ -159,7 +159,7 @@
                "quickBarSlot":2
             },
             {
-               "itemType":"FirefighterAxe_Green",
+               "itemType":"FirefighterAxe",
                "spawnWeight":3,
                "attributes":{
                   "healthMin":0.8,
@@ -704,7 +704,9 @@
             "ChelatingTablets",
             "PurificationTablets",
             "FilteringBottle",
-            "AmmoBox_45ACP_25rnd"
+            "AmmoBox_45ACP_25rnd",
+            "Whetstone",
+            "WeaponCleaningKit"
           ]
         }
     ]
