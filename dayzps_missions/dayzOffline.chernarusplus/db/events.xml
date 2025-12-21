@@ -666,9 +666,9 @@
         </children>
     </event>
     <event name="ItemPlanks">
-        <nominal>50</nominal>
-        <min>40</min>
-        <max>50</max>
+        <nominal>20</nominal>
+        <min>15</min>
+        <max>25</max>
         <lifetime>7200</lifetime>
         <restock>0</restock>
         <saferadius>250</saferadius>
@@ -717,9 +717,9 @@
         </children>
     </event>
     <event name="StaticBonfire">
-        <nominal>30</nominal>
-        <min>24</min>
-        <max>40</max>
+        <nominal>15</nominal>
+        <min>12</min>
+        <max>20</max>
         <lifetime>86400</lifetime>
         <restock>0</restock>
         <saferadius>100</saferadius>
@@ -735,9 +735,9 @@
         </children>
     </event>
     <event name="StaticChristmasTree">
-        <nominal>20</nominal>
-        <min>16</min>
-        <max>25</max>
+        <nominal>0</nominal>
+        <min>0</min>
+        <max>0</max>
         <lifetime>43200</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -752,9 +752,9 @@
         </children>
     </event>
     <event name="StaticContaminatedArea">
-        <nominal>0</nominal>
-        <min>2</min>
-        <max>4</max>
+        <nominal>4</nominal>
+        <min>3</min>
+        <max>6</max>
         <lifetime>2100</lifetime>
         <restock>0</restock>
         <saferadius>0</saferadius>
@@ -802,9 +802,9 @@
         </children>
     </event>
     <event name="StaticMilitaryConvoy">
-        <nominal>20</nominal>
-        <min>16</min>
-        <max>25</max>
+        <nominal>9</nominal>
+        <min>7</min>
+        <max>20</max>
         <lifetime>3600</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -818,9 +818,9 @@
         <children/>
     </event>
     <event name="StaticPoliceCar">
-        <nominal>30</nominal>
-        <min>24</min>
-        <max>40</max>
+        <nominal>10</nominal>
+        <min>8</min>
+        <max>12</max>
         <lifetime>2500</lifetime>
         <restock>0</restock>
         <saferadius>300</saferadius>
@@ -837,9 +837,9 @@
         </children>
     </event>
     <event name="StaticPoliceSituation">
-        <nominal>15</nominal>
-        <min>12</min>
-        <max>20</max>
+        <nominal>6</nominal>
+        <min>4</min>
+        <max>8</max>
         <lifetime>3600</lifetime>
         <restock>0</restock>
         <saferadius>300</saferadius>
@@ -853,9 +853,9 @@
         <children/>
     </event>
     <event name="StaticSantaCrash">
-        <nominal>10</nominal>
-        <min>8</min>
-        <max>15</max>
+        <nominal>4</nominal>
+        <min>3</min>
+        <max>6</max>
         <lifetime>3600</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -871,9 +871,9 @@
         </children>
     </event>
     <event name="StaticTrain">
-        <nominal>8</nominal>
-        <min>6</min>
-        <max>10</max>
+        <nominal>4</nominal>
+        <min>3</min>
+        <max>5</max>
         <lifetime>7200</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
