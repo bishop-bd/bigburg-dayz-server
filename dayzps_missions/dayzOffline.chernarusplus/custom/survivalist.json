@@ -1,46 +1,27 @@
 {
     "spawnWeight": 1,
-    "name": "Military - m4a1",
+    "name": "Survivalist",
     "characterTypes": [
-        "SurvivorM_Mirek",
         "SurvivorM_Boris",
         "SurvivorM_Cyril",
         "SurvivorM_Denis",
         "SurvivorM_Elias",
-        "SurvivorM_Francis",
         "SurvivorM_Guo",
         "SurvivorM_Hassan",
-        "SurvivorM_Indar",
         "SurvivorM_Jose",
-        "SurvivorM_Kaito",
         "SurvivorM_Lewis",
-        "SurvivorM_Manua",
-        "SurvivorM_Niki",
         "SurvivorM_Oliver",
         "SurvivorM_Peter",
-        "SurvivorM_Quinn",
         "SurvivorM_Rolf",
-        "SurvivorM_Seth",
-        "SurvivorM_Taiki",
-        "SurvivorF_Eva",
-        "SurvivorF_Frida",
-        "SurvivorF_Gabi",
-        "SurvivorF_Helga",
-        "SurvivorF_Irena",
-        "SurvivorF_Judy",
-        "SurvivorF_Keiko",
-        "SurvivorF_Linda",
-        "SurvivorF_Maria",
-        "SurvivorF_Naomi",
-        "SurvivorF_Baty"
+        "SurvivorM_Seth"
     ],
     "attachmentSlotItemSets": [
         {
             "slotName": "shoulderL",
             "discreteItemSets": [
                 {
-                    "itemType": "M4A1_Black",
-                    "spawnWeight": 1,
+                    "itemType": "Mosin9130",
+                    "spawnWeight": 4,
                     "attributes": {
                         "healthMin": 0.8,
                         "healthMax": 1,
@@ -50,7 +31,21 @@
                     "quickBarSlot": 1,
                     "complexChildrenTypes": [
                         {
-                            "itemType": "ACOGOptic_6x",
+                            "itemType": "PUScopeOptic",
+                            "attributes": {
+                                "healthMin": 0.9,
+                                "healthMax": 0.9,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1,
+                            "simpleChildrenUseDefaultAttributes": true,
+                            "simpleChildrenTypes": [
+                                "Battery9V"
+                            ]
+                        },
+                        {
+                            "itemType": "GhillieAtt_Woodland",
                             "attributes": {
                                 "healthMin": 0.9,
                                 "healthMax": 0.9,
@@ -60,103 +55,10 @@
                             "quickBarSlot": -1
                         },
                         {
-                            "itemType": "M4_OEBttstck_Black",
+                            "itemType": "Mosin_Compensator",
                             "attributes": {
                                 "healthMin": 0.9,
                                 "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "M4_PlasticHndgrd_Black",
-                            "attributes": {
-                                "healthMin": 0.9,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "M4_Suppressor",
-                            "attributes": {
-                                "healthMin": 0.9,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "Mag_STANAG_30Rnd",
-                            "attributes": {
-                                "healthMin": 0.8,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        }
-                    ]
-                },
-                {
-                    "itemType": "M4A1_Green",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": 1,
-                    "complexChildrenTypes": [
-                        {
-                            "itemType": "ACOGOptic",
-                            "attributes": {
-                                "healthMin": 1,
-                                "healthMax": 1,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "M4_OEBttstck_Green",
-                            "attributes": {
-                                "healthMin": 0.9,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "M4_PlasticHndgrd_Green",
-                            "attributes": {
-                                "healthMin": 0.9,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "M4_Suppressor",
-                            "attributes": {
-                                "healthMin": 0.9,
-                                "healthMax": 0.9,
-                                "quantityMin": 1,
-                                "quantityMax": 1
-                            },
-                            "quickBarSlot": -1
-                        },
-                        {
-                            "itemType": "Mag_STANAG_30Rnd",
-                            "attributes": {
-                                "healthMin": 1,
-                                "healthMax": 1,
                                 "quantityMin": 1,
                                 "quantityMax": 1
                             },
@@ -170,26 +72,31 @@
             "slotName": "shoulderR",
             "discreteItemSets": [
                 {
-                    "itemType": "FirefighterAxe",
-                    "spawnWeight": 3,
+                    "itemType": "Mp133Shotgun",
+                    "spawnWeight": 4,
                     "attributes": {
                         "healthMin": 0.8,
-                        "healthMax": 0.8,
+                        "healthMax": 1,
                         "quantityMin": 1,
                         "quantityMax": 1
                     },
-                    "quickBarSlot": 2
-                },
-                {
-                    "itemType": "FirefighterAxe",
-                    "spawnWeight": 3,
-                    "attributes": {
-                        "healthMin": 0.8,
-                        "healthMax": 0.8,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": 2
+                    "quickBarSlot": 2,
+                    "complexChildrenTypes": [
+                        {
+                            "itemType": "FNP45_MRDSOptic",
+                            "attributes": {
+                                "healthMin": 0.9,
+                                "healthMax": 0.9,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1,
+                            "simpleChildrenUseDefaultAttributes": true,
+                            "simpleChildrenTypes": [
+                                "Battery9V"
+                            ]
+                        }
+                    ]
                 }
             ]
         },
@@ -197,7 +104,7 @@
             "slotName": "Vest",
             "discreteItemSets": [
                 {
-                    "itemType": "PlateCarrierVest_Camo",
+                    "itemType": "HuntingVest",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -207,57 +114,18 @@
                     },
                     "quickBarSlot": -1,
                     "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "PlateCarrierHolster_Camo",
-                        "PlateCarrierPouches_Camo"
-                    ]
-                },
-                {
-                    "itemType": "PlateCarrierVest_Camo",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1,
-                    "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "PlateCarrierHolster_Camo",
-                        "PlateCarrierPouches_Camo"
-                    ]
-                },
-                {
-                    "itemType": "PlateCarrierVest_Camo",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1,
-                    "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "PlateCarrierHolster_Camo",
-                        "PlateCarrierPouches_Camo"
-                    ]
-                },
-                {
-                    "itemType": "PlateCarrierVest_Camo",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1,
-                    "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "PlateCarrierHolster_Camo",
-                        "PlateCarrierPouches_Camo"
+                    "simpleChildrenTypes": [],
+                    "complexChildrenTypes": [
+                        {
+                            "itemType": "Hook",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        }
                     ]
                 }
             ]
@@ -266,39 +134,7 @@
             "slotName": "Back",
             "discreteItemSets": [
                 {
-                    "itemType": "CoyoteBag_Brown",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 0.8,
-                        "healthMax": 0.8,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1,
-                    "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "Mag_STANAG_30Rnd",
-                        "Mag_STANAG_30Rnd"
-                    ]
-                },
-                {
-                    "itemType": "CoyoteBag_Green",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 0.8,
-                        "healthMax": 0.8,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1,
-                    "simpleChildrenUseDefaultAttributes": false,
-                    "simpleChildrenTypes": [
-                        "Mag_STANAG_30Rnd",
-                        "Mag_STANAG_30Rnd"
-                    ]
-                },
-                {
-                    "itemType": "CoyoteBag_Brown",
+                    "itemType": "TortillaBag",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 0.8,
@@ -309,8 +145,10 @@
                     "quickBarSlot": -1,
                     "simpleChildrenUseDefaultAttributes": true,
                     "simpleChildrenTypes": [
-                        "Mag_STANAG_30Rnd",
-                        "Mag_STANAG_30Rnd"
+                        "AmmoBox_00buck_10rnd",
+                        "AmmoBox_00buck_10rnd",
+                        "AmmoBox_762x54Tracer_20Rnd",
+                        "AmmoBox_762x54Tracer_20Rnd"
                     ]
                 }
             ]
@@ -319,45 +157,7 @@
             "slotName": "Headgear",
             "discreteItemSets": [
                 {
-                    "itemType": "BallisticHelmet_Navy",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "BallisticHelmet_Green",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                }
-            ]
-        },
-        {
-            "slotName": "Armband",
-            "discreteItemSets": [
-                {
-                    "itemType": "Armband_Chernarus",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "Armband_Livonia",
+                    "itemType": "Headdress_Wolf",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -384,7 +184,38 @@
                     "quickBarSlot": -1,
                     "simpleChildrenUseDefaultAttributes": false,
                     "simpleChildrenTypes": [],
-                    "complexChildrenTypes": []
+                    "complexChildrenTypes": [
+                        {
+                            "itemType": "PlateCarrierHolster_Camo",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        },
+                        {
+                            "itemType": "NylonKnifeSheath",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        },
+                        {
+                            "itemType": "Canteen",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        }
+                    ]
                 }
             ]
         },
@@ -392,7 +223,7 @@
             "slotName": "Gloves",
             "discreteItemSets": [
                 {
-                    "itemType": "WoolGloves_White",
+                    "itemType": "PaddedGloves_Threat",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -403,7 +234,7 @@
                     "quickBarSlot": -1
                 },
                 {
-                    "itemType": "WoolGlovesFingerless_White",
+                    "itemType": "PaddedGloves_Brown",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -419,7 +250,7 @@
             "slotName": "Mask",
             "discreteItemSets": [
                 {
-                    "itemType": "Balaclava3Holes_White",
+                    "itemType": "BalaclavaMask_Blackskull",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -428,48 +259,6 @@
                         "quantityMax": 1
                     },
                     "quickBarSlot": -1
-                },
-                {
-                    "itemType": "Balaclava3Holes_White",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                }
-            ]
-        },
-        {
-            "slotName": "Eyewear",
-            "discreteItemSets": [
-                {
-                    "itemType": "SportGlasses_Green",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "SportGlasses_Blue",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "",
-                    "spawnWeight": 1
                 }
             ]
         },
@@ -477,18 +266,7 @@
             "slotName": "Body",
             "discreteItemSets": [
                 {
-                    "itemType": "USMCJacket_Woodland",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "OMKJacket_Navy",
+                    "itemType": "HuntingJacket_Autumn",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -504,7 +282,7 @@
             "slotName": "Legs",
             "discreteItemSets": [
                 {
-                    "itemType": "USMCPants_Woodland",
+                    "itemType": "HunterPants_Autumn",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -515,34 +293,7 @@
                     "quickBarSlot": -1
                 },
                 {
-                    "itemType": "OMKPants_Navy",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                }
-            ]
-        },
-        {
-            "slotName": "Legs",
-            "discreteItemSets": [
-                {
-                    "itemType": "USMCPants_Woodland",
-                    "spawnWeight": 1,
-                    "attributes": {
-                        "healthMin": 1,
-                        "healthMax": 1,
-                        "quantityMin": 1,
-                        "quantityMax": 1
-                    },
-                    "quickBarSlot": -1
-                },
-                {
-                    "itemType": "OMKPants_Navy",
+                    "itemType": "HunterPants_Brown",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -558,7 +309,7 @@
             "slotName": "Feet",
             "discreteItemSets": [
                 {
-                    "itemType": "MilitaryBoots_Bluerock",
+                    "itemType": "CombatBoots_Green",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -569,7 +320,7 @@
                     "quickBarSlot": -1
                 },
                 {
-                    "itemType": "MilitaryBoots_Black",
+                    "itemType": "CombatBoots_Brown",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -580,7 +331,7 @@
                     "quickBarSlot": -1
                 },
                 {
-                    "itemType": "MilitaryBoots_Brown",
+                    "itemType": "CombatBoots_Black",
                     "spawnWeight": 1,
                     "attributes": {
                         "healthMin": 1,
@@ -643,7 +394,7 @@
                     ]
                 },
                 {
-                    "itemType": "M67Grenade",
+                    "itemType": "FlashGrenade",
                     "attributes": {
                         "healthMin": 1,
                         "healthMax": 1,
@@ -653,7 +404,7 @@
                     "quickBarSlot": -1
                 },
                 {
-                    "itemType": "M67Grenade",
+                    "itemType": "FlashGrenade",
                     "attributes": {
                         "healthMin": 1,
                         "healthMax": 1,
@@ -713,14 +464,26 @@
                     "quickBarSlot": 6
                 },
                 {
-                    "itemType": "FNX45",
+                    "itemType": "Longhorn",
                     "attributes": {
                         "healthMin": 1,
                         "healthMax": 1,
                         "quantityMin": 1,
                         "quantityMax": 1
                     },
-                    "quickBarSlot": 4
+                    "quickBarSlot": 4,
+                    "complexChildrenTypes": [
+                        {
+                            "itemType": "PistolOptic",
+                            "attributes": {
+                                "healthMin": 1,
+                                "healthMax": 1,
+                                "quantityMin": 1,
+                                "quantityMax": 1
+                            },
+                            "quickBarSlot": -1
+                        }
+                    ]
                 },
                 {
                     "itemType": "HuntingKnife",
@@ -731,18 +494,25 @@
                         "quantityMax": 1
                     },
                     "quickBarSlot": 5
+                },
+                {
+                    "itemType": "FishingRod",
+                    "attributes": {
+                        "healthMin": 1,
+                        "healthMax": 1,
+                        "quantityMin": 1,
+                        "quantityMax": 1
+                    },
+                    "quickBarSlot": 8
                 }
             ],
             "simpleChildrenUseDefaultAttributes": false,
             "simpleChildrenTypes": [
-                "Mag_STANAG_30Rnd",
-                "AmmoBox_556x45Tracer_20Rnd",
-                "Mag_FNX45_15Rnd",
                 "TacticalBaconCan",
                 "ChelatingTablets",
-                "PurificationTablets",
                 "FilteringBottle",
-                "AmmoBox_45ACP_25rnd",
+                "AmmoBox_762x54Tracer_20Rnd",
+                "AmmoBox_308Win_20Rnd",
                 "Whetstone",
                 "WeaponCleaningKit"
             ]
